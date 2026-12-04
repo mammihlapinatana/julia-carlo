@@ -3,62 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Юлия Карло — AI-продукты для сложных рабочих процессов</title>
-  <meta name="description" content="Юлия Карло: продуктовый дизайн → Product Management. Создаю AI-продукты для сложных рабочих процессов. Verifix — мониторинг договоров; Matrix — рабочая таблица документов внутри продукта. Открыта к ролям PM в AI и B2B.">
-  <meta name="theme-color" content="#e4e5df">
+  <title>Юлия Карло — Product Manager · AI / B2B</title>
+  <meta name="description" content="Юлия Карло — Product Manager. AI-продукты для сложных B2B-процессов: Verifix (мониторинг договоров), Matrix (рабочая таблица документов). LegalTech · CorpTech.">
+  <meta name="theme-color" content="#11140f">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=25">
+  <link rel="stylesheet" href="styles.css?v=30">
 </head>
 <body>
   <a class="skip" href="#hero">К содержанию</a>
 
-  <nav class="spine" aria-label="Разделы страницы">
-    <span class="spine-mark" aria-hidden="true"></span>
-    <a href="#hero" data-index="0" aria-label="01 Профиль">
-      <span class="spine-num" aria-hidden="true">01</span>
-      <span class="spine-name">Профиль</span>
-    </a>
-    <a href="#cases" data-index="1" aria-label="02 Кейсы">
-      <span class="spine-num" aria-hidden="true">02</span>
-      <span class="spine-name">Кейсы</span>
-    </a>
-    <a href="#about" data-index="2" aria-label="03 Опыт">
-      <span class="spine-num" aria-hidden="true">03</span>
-      <span class="spine-name">Опыт</span>
-    </a>
-    <a href="#contact" data-index="3" aria-label="04 Контакт">
-      <span class="spine-num" aria-hidden="true">04</span>
-      <span class="spine-name">Контакт</span>
-    </a>
-  </nav>
+  <header class="topbar">
+    <a class="topbar-brand" href="#hero">Юлия Карло</a>
+    <nav class="spine" aria-label="Разделы страницы">
+      <a href="#hero" data-index="0">Профиль</a>
+      <a href="#cases" data-index="1">Кейсы</a>
+      <a href="#about" data-index="2">Опыт</a>
+      <a href="#contact" data-index="3" class="spine-cta">Связаться</a>
+    </nav>
+  </header>
 
   <main>
-    <section id="hero" class="hero" aria-labelledby="hero-claim">
+    <section id="hero" class="hero" aria-labelledby="hero-name">
       <div class="hero-atmosphere" aria-hidden="true"></div>
 
       <div class="hero-copy">
-        <p class="hero-kicker reveal" style="--d:0">AI · B2B · Product</p>
-        <h1 class="claim reveal" id="hero-claim" style="--d:1">
-          <span>Создаю</span>
-          <span><em>AI-продукты</em></span>
-          <span>для сложных</span>
-          <span>рабочих процессов</span>
+        <p class="hero-kicker reveal" style="--d:0">Product Manager · AI / B2B</p>
+        <h1 class="brand-hero reveal" id="hero-name" style="--d:1">
+          <span class="brand-hero-first">Юлия</span>
+          <em class="brand-hero-last">Карло</em>
         </h1>
-
-        <div class="hero-panel reveal" style="--d:2">
-          <p class="lede">Соединяю UX-исследования, продуктовую проработку и разработку с AI-инструментами. В Verifix работаю напрямую с заказчиком и создаю систему мониторинга договоров вместе с дизайнером и специалистом по&nbsp;1С</p>
-          <p class="actions">
-            <a class="action" href="#cases">Смотреть кейсы <span aria-hidden="true">→</span></a>
-            <a class="action action-quiet" href="#contact">Связаться</a>
-          </p>
-          <p class="footnote">Открыта к ролям Product Manager в AI и B2B. Также рассматриваю проектную работу</p>
-        </div>
+        <p class="claim reveal" id="hero-claim" style="--d:2">Создаю AI-продукты для сложных рабочих процессов</p>
+        <p class="lede reveal" style="--d:3">Соединяю UX-исследования, продуктовую проработку и разработку с AI-инструментами. В Verifix работаю напрямую с заказчиком и создаю систему мониторинга договоров вместе с дизайнером и специалистом по&nbsp;1С</p>
+        <p class="actions reveal" style="--d:4">
+          <a class="action" href="#cases">Смотреть кейсы <span aria-hidden="true">→</span></a>
+          <a class="action action-quiet" href="#contact">Написать</a>
+        </p>
+        <p class="hero-tags reveal" style="--d:5">AI · B2B · LegalTech · CorpTech</p>
       </div>
 
-      <aside class="hero-stage reveal-stage" aria-label="Юлия Карло">
+      <aside class="hero-stage reveal-stage" aria-label="Портрет">
         <figure class="portrait-plate">
           <div class="portrait-frame">
             <img
@@ -70,9 +56,8 @@
               fetchpriority="high">
           </div>
           <figcaption>
-            <p class="brand"><span class="brand-first">Юлия</span> <em class="brand-last">Карло</em></p>
-            <p class="plate-focus">AI · B2B · LegalTech · CorpTech</p>
             <p class="plate-role">Полная разработка продукта</p>
+            <p class="plate-note">Открыта к ролям PM в AI и B2B · также к проектной работе</p>
           </figcaption>
         </figure>
       </aside>
@@ -80,10 +65,11 @@
 
     <section id="cases" class="block cases" aria-labelledby="cases-title">
       <div class="block-head">
-        <p class="index">02</p>
-        <h2 id="cases-title">Избранные кейсы</h2>
-        <p class="block-lede">Два масштаба продуктовой работы: разработка Verifix с нуля и развитие Matrix — фичи для работы с документами внутри продукта</p>
+        <p class="index">01 · Selected work</p>
+        <h2 id="cases-title">Кейсы, которые показывают продуктовую роль</h2>
+        <p class="block-lede">Два масштаба: продукт с нуля и развитие фичи внутри живой системы. Описание открывается по клику на карточку</p>
       </div>
+
       <div class="case-index" data-reveal-group>
         <button
           type="button"
@@ -91,46 +77,54 @@
           data-case-open="verifix"
           aria-expanded="false"
           aria-controls="verifix">
-          <p class="case-tile-meta">VERIFIX · B2B-продукт</p>
+          <div class="case-tile-top">
+            <p class="case-tile-meta">01 · Verifix · B2B-продукт</p>
+            <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+          </div>
           <p class="case-tile-title">Мониторинг исполнения договоров</p>
-          <p>Мониторинг рисков по исполняемым контрактам на всех жизненных этапах контракта: заключение, исполнение и завершение</p>
-          <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+          <p class="case-tile-impact">Собрала разрозненные источники (1С, ЕИС, документы) в одно рабочее пространство для контроля рисков на всех этапах контракта</p>
+          <p class="case-tile-summary">Мониторинг рисков по исполняемым контрактам на всех жизненных этапах контракта: заключение, исполнение и завершение</p>
         </button>
+
         <button
           type="button"
           class="case-tile reveal-item"
           data-case-open="matrix"
           aria-expanded="false"
           aria-controls="matrix">
-          <p class="case-tile-meta">MATRIX · Фича внутри Verifix</p>
+          <div class="case-tile-top">
+            <p class="case-tile-meta">02 · Matrix · Фича внутри Verifix</p>
+            <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+          </div>
           <p class="case-tile-title">От списка файлов — к рабочей таблице</p>
-          <p>Массовая обработка документов, сопровождающий контракт, и извлечение из них необходимой информации в удобную сводку</p>
-          <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+          <p class="case-tile-impact">Перестроила сценарий работы с документами: вместо длинного списка — сводка по типам с нужными полями для сопоставления</p>
+          <p class="case-tile-summary">Массовая обработка документов, сопровождающий контракт, и извлечение из них необходимой информации в удобную сводку</p>
         </button>
       </div>
     </section>
 
     <section id="verifix" class="block case" aria-labelledby="verifix-title" hidden data-case-panel>
-      <div class="block-head">
-        <p class="index">Verifix</p>
-        <div class="case-top">
-          <h2 id="verifix-title">Мониторинг исполнения договоров</h2>
-          <div class="case-copy">
+      <div class="case-rail">
+        <p class="index">Case 01 · Verifix</p>
+        <h2 id="verifix-title">Мониторинг исполнения договоров</h2>
+        <div class="case-frame">
+          <div class="case-col">
+            <h3 class="case-label">Задача</h3>
             <div class="prose">
               <p>Чтобы проверить исполнение договора, сотруднику строительной СРО (саморегулируемой организации) нужно сопоставить сведения из&nbsp;1С, ЕИС (Единой информационной системы в сфере закупок) и документов. Важно понять, где есть риск, а где для вывода пока не хватает данных.</p>
               <p>Verifix собирает эти сведения в одном рабочем пространстве. Реестр помогает выбрать договор для проверки. В карточке можно изучить основание сигнала, этапы, приёмки, оплаты и подтверждающие документы.</p>
             </div>
-            <aside class="marginalia">
-              <div>
-                <h3>Моя роль</h3>
-                <p>Разрабатываю продукт с нуля с помощью AI-инструментов и напрямую работаю с заказчиком. Сотрудничаю с дизайнером и специалистом по&nbsp;1С. Развиваю систему по мере её использования.</p>
-              </div>
-              <div>
-                <h3>Статус</h3>
-                <p>Заказ на разработку оплачен. Системой пользуются несколько сотрудников заказчика. Следующий этап — измерить время работы с договором и объём ручной проверки.</p>
-              </div>
-            </aside>
           </div>
+          <aside class="case-aside">
+            <div>
+              <h3 class="case-label">Моя роль</h3>
+              <p>Разрабатываю продукт с нуля с помощью AI-инструментов и напрямую работаю с заказчиком. Сотрудничаю с дизайнером и специалистом по&nbsp;1С. Развиваю систему по мере её использования.</p>
+            </div>
+            <div>
+              <h3 class="case-label">Статус</h3>
+              <p>Заказ на разработку оплачен. Системой пользуются несколько сотрудников заказчика. Следующий этап — измерить время работы с договором и объём ручной проверки.</p>
+            </div>
+          </aside>
         </div>
       </div>
 
@@ -305,30 +299,34 @@
     </section>
 
     <section id="matrix" class="block case" aria-labelledby="matrix-title" hidden data-case-panel>
-      <div class="block-head">
-        <p class="index">Matrix · Развитие фичи внутри Verifix</p>
-        <div class="case-top">
-          <h2 id="matrix-title">От списка файлов — к рабочей таблице по договору</h2>
-          <div class="case-copy">
+      <div class="case-rail">
+        <p class="index">Case 02 · Matrix · Фича внутри Verifix</p>
+        <h2 id="matrix-title">От списка файлов — к рабочей таблице по договору</h2>
+        <div class="case-frame">
+          <div class="case-col">
+            <h3 class="case-label">Задача</h3>
             <div class="prose">
-              <p><strong>Задача.</strong> В карточке договора накапливаются акты, платёжные документы, дополнительные соглашения и другие файлы. Сотруднику нужно найти конкретные сведения и сопоставить документы. Длинный список файлов не помогает быстро увидеть нужные данные.</p>
-              <p><strong>Подход.</strong> Предложила организовать документы по типам. Акты, платежи и претензии отвечают на разные вопросы, поэтому для них нужны разные наборы полей. Общие сведения — источник, номер, дата, сумма и статус разбора — связывают документы в единую рабочую таблицу.</p>
+              <p>В карточке договора накапливаются акты, платёжные документы, дополнительные соглашения и другие файлы. Сотруднику нужно найти конкретные сведения и сопоставить документы. Длинный список файлов не помогает быстро увидеть нужные данные.</p>
             </div>
-            <aside class="marginalia">
-              <div>
-                <h3>Моя роль</h3>
-                <p>Уточнила пользовательский сценарий и пересмотрела структуру представления документов. Предложила группировать их по типам вместо этапов договора: в большинстве рассматриваемых договоров нескольких этапов нет. Уточнила нужные сведения — источник документа и состав работ — и предложила рассматривать претензии отдельно. Поддержала чат на уровне конкретного документа как направление развития.</p>
-              </div>
-              <div>
-                <h3>Статус</h3>
-                <p>Текущая версия развёрнута в production. Фича развивается.</p>
-              </div>
-              <div>
-                <h3>Ожидаемая польза</h3>
-                <p>Меньше ручного поиска по файлам и более удобное сопоставление сведений по договору.</p>
-              </div>
-            </aside>
+            <h3 class="case-label">Подход</h3>
+            <div class="prose">
+              <p>Предложила организовать документы по типам. Акты, платежи и претензии отвечают на разные вопросы, поэтому для них нужны разные наборы полей. Общие сведения — источник, номер, дата, сумма и статус разбора — связывают документы в единую рабочую таблицу.</p>
+            </div>
           </div>
+          <aside class="case-aside">
+            <div>
+              <h3 class="case-label">Моя роль</h3>
+              <p>Уточнила пользовательский сценарий и пересмотрела структуру представления документов. Предложила группировать их по типам вместо этапов договора: в большинстве рассматриваемых договоров нескольких этапов нет. Уточнила нужные сведения — источник документа и состав работ — и предложила рассматривать претензии отдельно. Поддержала чат на уровне конкретного документа как направление развития.</p>
+            </div>
+            <div>
+              <h3 class="case-label">Статус</h3>
+              <p>Текущая версия развёрнута в production. Фича развивается.</p>
+            </div>
+            <div>
+              <h3 class="case-label">Ожидаемая польза</h3>
+              <p>Меньше ручного поиска по файлам и более удобное сопоставление сведений по договору.</p>
+            </div>
+          </aside>
         </div>
       </div>
 
@@ -440,17 +438,19 @@
 
     <section id="about" class="block about" aria-labelledby="about-title">
       <div class="block-head">
-        <p class="index">03</p>
-        <h2 id="about-title">Масштаб предыдущего опыта</h2>
+        <p class="index">02 · Background</p>
+        <h2 id="about-title">Опыт до продуктовой роли</h2>
         <p class="block-lede">До Verifix — продуктовый дизайн, DesignOps и руководство дизайном в корпоративных системах. Сейчас усиливаю продуктовую роль на живых AI-кейсах</p>
       </div>
 
       <div class="posts">
         <article class="post">
+          <p class="post-meta">GenAI · Enterprise</p>
           <h3>ДаВинчи — корпоративная GenAI-платформа</h3>
           <p>Работала над платформой примерно с 10&nbsp;000 пользователей: позиционированием, исследованиями, пользовательскими сценариями и интерфейсами. Организовывала взаимодействие дизайна, аналитики и фронтенда.</p>
         </article>
         <article class="post">
+          <p class="post-meta">DesignOps · Leadership</p>
           <h3>DesignOps и руководство дизайном</h3>
           <p>Руководила работой 5 дизайнеров на 10 проектах. Развивала UX-исследования, профессиональный рост команды и рабочие процессы. Работала с корпоративными BI-, ERP- и BPM-системами.</p>
         </article>
@@ -478,7 +478,7 @@
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="contact-inner">
-        <p class="index index-light">04</p>
+        <p class="index index-light">03 · Contact</p>
         <h2 id="contact-title">Обсудим ваш продукт?</h2>
         <p class="contact-lede">Ищу PM-роль в AI- или B2B-команде. Буду рада обсудить задачи, где полезны мой опыт исследований, продуктового дизайна и разработки с AI-инструментами</p>
         <p class="contact-extra">Также открыта к проектной работе над автоматизацией рабочих процессов</p>
@@ -488,6 +488,6 @@
     </section>
   </main>
 
-  <script src="main.js?v=25"></script>
+  <script src="main.js?v=30"></script>
 </body>
 </html>

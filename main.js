@@ -13,17 +13,13 @@ const CONTACT_LABELS = {
   resume: "Резюме",
 };
 
+const topbar = document.querySelector(".topbar");
 const spine = document.querySelector(".spine");
-const mark = document.querySelector(".spine-mark");
 const spineLinks = [...document.querySelectorAll(".spine a")];
 const sections = [...document.querySelectorAll("main section")];
 const caseButtons = [...document.querySelectorAll("[data-case-open]")];
 const casePanels = [...document.querySelectorAll("[data-case-panel]")];
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-function placeMark() {
-  /* Active state is handled by .is-on styles; floating mark is unused. */
-}
 
 function setActive(id) {
   const link = spineLinks.find((item) => item.getAttribute("href") === `#${id}`);
@@ -99,8 +95,9 @@ function syncActive() {
 }
 
 function stickyOffset() {
-  if (!spine) return 0;
-  return spine.getBoundingClientRect().height + 8;
+  const bar = topbar || spine;
+  if (!bar) return 0;
+  return bar.getBoundingClientRect().height + 8;
 }
 
 function scrollToId(id) {
