@@ -17,6 +17,8 @@ const spine = document.querySelector(".spine");
 const mark = document.querySelector(".spine-mark");
 const spineLinks = [...document.querySelectorAll(".spine a")];
 const sections = [...document.querySelectorAll("main section")];
+const caseButtons = [...document.querySelectorAll("[data-case-open]")];
+const casePanels = [...document.querySelectorAll("[data-case-panel]")];
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function placeMark() {
@@ -38,10 +40,58 @@ function currentSectionId() {
   const probe = window.innerHeight * 0.38;
   let current = sections[0]?.id || "hero";
   for (const section of sections) {
+    if (section.hasAttribute("hidden")) continue;
     const top = section.getBoundingClientRect().top;
     if (top <= probe) current = section.id;
   }
+  if (current === "verifix" || current === "matrix") return "cases";
   return current;
+}
+
+function setCaseOpen(id, { scroll = true } = {}) {
+  const openId = id || null;
+
+  caseButtons.forEach((button) => {
+    const target = button.getAttribute("data-case-open");
+    const isOpen = Boolean(openId) && target === openId;
+    button.classList.toggle("is-open", isOpen);
+    button.setAttribute("aria-expanded", String(isOpen));
+    const label = button.querySelector("[data-case-go-label]");
+    if (label) label.textContent = isOpen ? "Свернуть кейс" : "Открыть кейс";
+  });
+
+  casePanels.forEach((panel) => {
+    const isOpen = Boolean(openId) && panel.id === openId;
+    panel.hidden = !isOpen;
+  });
+
+  if (openId && scroll) {
+    requestAnimationFrame(() => scrollToId(openId));
+    history.replaceState(null, "", `#${openId}`);
+  } else if (!openId && scroll) {
+    history.replaceState(null, "", "#cases");
+  }
+}
+
+function initCases() {
+  caseButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const id = button.getAttribute("data-case-open");
+      const alreadyOpen = button.getAttribute("aria-expanded") === "true";
+      setCaseOpen(alreadyOpen ? null : id, { scroll: !alreadyOpen });
+      if (alreadyOpen) {
+        setActive("cases");
+        scrollToId("cases");
+      } else {
+        setActive("cases");
+      }
+    });
+  });
+
+  const hash = window.location.hash.slice(1);
+  if (hash === "verifix" || hash === "matrix") {
+    setCaseOpen(hash, { scroll: false });
+  }
 }
 
 function syncActive() {
@@ -186,6 +236,7 @@ function initCarousel(root) {
 }
 
 document.querySelectorAll("[data-carousel]").forEach(initCarousel);
+initCases();
 renderContacts();
 
 let ticking = false;
@@ -205,6 +256,9 @@ spine?.addEventListener("click", (event) => {
   const id = link.getAttribute("href")?.slice(1);
   if (!id) return;
   event.preventDefault();
+  if (id !== "verifix" && id !== "matrix") {
+    setCaseOpen(null, { scroll: false });
+  }
   setActive(id);
   scrollToId(id);
   history.replaceState(null, "", `#${id}`);
@@ -216,6 +270,11 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     const id = anchor.getAttribute("href")?.slice(1);
     if (!id || !document.getElementById(id)) return;
     event.preventDefault();
+    if (id === "verifix" || id === "matrix") {
+      setCaseOpen(id);
+      setActive("cases");
+      return;
+    }
     setActive(id);
     scrollToId(id);
     history.replaceState(null, "", `#${id}`);

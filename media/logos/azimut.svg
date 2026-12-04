@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Азимут Отели">
+  <title>Азимут Отели</title>
+  <rect width="240" height="64" fill="none"/>
+  <g transform="translate(18,14)">
+    <circle cx="18" cy="18" r="17" fill="none" stroke="#C8102E" stroke-width="2.4"/>
+    <path d="M18 3.5 L20.2 15.2 L32 18 L20.2 20.8 L18 32.5 L15.8 20.8 L4 18 L15.8 15.2 Z" fill="#C8102E"/>
+  </g>
+  <text x="62" y="33" fill="#1A1A1A" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0.08em">AZIMUT</text>
+  <text x="62" y="50" fill="#6E6E6E" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="0.24em">HOTELS</text>
+</svg>

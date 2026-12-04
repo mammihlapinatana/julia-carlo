@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=24">
+  <link rel="stylesheet" href="styles.css?v=25">
 </head>
 <body>
   <a class="skip" href="#hero">К содержанию</a>
@@ -25,20 +25,12 @@
       <span class="spine-num" aria-hidden="true">02</span>
       <span class="spine-name">Кейсы</span>
     </a>
-    <a href="#verifix" data-index="2" aria-label="03 Verifix">
+    <a href="#about" data-index="2" aria-label="03 Опыт">
       <span class="spine-num" aria-hidden="true">03</span>
-      <span class="spine-name">Verifix</span>
-    </a>
-    <a href="#matrix" data-index="3" aria-label="04 Matrix">
-      <span class="spine-num" aria-hidden="true">04</span>
-      <span class="spine-name">Matrix</span>
-    </a>
-    <a href="#about" data-index="4" aria-label="05 Опыт">
-      <span class="spine-num" aria-hidden="true">05</span>
       <span class="spine-name">Опыт</span>
     </a>
-    <a href="#contact" data-index="5" aria-label="06 Контакт">
-      <span class="spine-num" aria-hidden="true">06</span>
+    <a href="#contact" data-index="3" aria-label="04 Контакт">
+      <span class="spine-num" aria-hidden="true">04</span>
       <span class="spine-name">Контакт</span>
     </a>
   </nav>
@@ -93,24 +85,34 @@
         <p class="block-lede">Два масштаба продуктовой работы: разработка Verifix с нуля и развитие Matrix — фичи для работы с документами внутри продукта</p>
       </div>
       <div class="case-index" data-reveal-group>
-        <a class="case-tile reveal-item" href="#verifix">
+        <button
+          type="button"
+          class="case-tile reveal-item"
+          data-case-open="verifix"
+          aria-expanded="false"
+          aria-controls="verifix">
           <p class="case-tile-meta">VERIFIX · B2B-продукт</p>
           <p class="case-tile-title">Мониторинг исполнения договоров</p>
           <p>Мониторинг рисков по исполняемым контрактам на всех жизненных этапах контракта: заключение, исполнение и завершение</p>
-          <span class="case-tile-go">Разбор кейса <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="case-tile reveal-item" href="#matrix">
+          <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+        </button>
+        <button
+          type="button"
+          class="case-tile reveal-item"
+          data-case-open="matrix"
+          aria-expanded="false"
+          aria-controls="matrix">
           <p class="case-tile-meta">MATRIX · Фича внутри Verifix</p>
           <p class="case-tile-title">От списка файлов — к рабочей таблице</p>
           <p>Массовая обработка документов, сопровождающий контракт, и извлечение из них необходимой информации в удобную сводку</p>
-          <span class="case-tile-go">Разбор кейса <span aria-hidden="true">→</span></span>
-        </a>
+          <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+        </button>
       </div>
     </section>
 
-    <section id="verifix" class="block case" aria-labelledby="verifix-title">
+    <section id="verifix" class="block case" aria-labelledby="verifix-title" hidden data-case-panel>
       <div class="block-head">
-        <p class="index">03 · Verifix</p>
+        <p class="index">Verifix</p>
         <div class="case-top">
           <h2 id="verifix-title">Мониторинг исполнения договоров</h2>
           <div class="case-copy">
@@ -302,9 +304,9 @@
       </div>
     </section>
 
-    <section id="matrix" class="block case" aria-labelledby="matrix-title">
+    <section id="matrix" class="block case" aria-labelledby="matrix-title" hidden data-case-panel>
       <div class="block-head">
-        <p class="index">04 · Matrix · Развитие фичи внутри Verifix</p>
+        <p class="index">Matrix · Развитие фичи внутри Verifix</p>
         <div class="case-top">
           <h2 id="matrix-title">От списка файлов — к рабочей таблице по договору</h2>
           <div class="case-copy">
@@ -438,7 +440,7 @@
 
     <section id="about" class="block about" aria-labelledby="about-title">
       <div class="block-head">
-        <p class="index">05</p>
+        <p class="index">03</p>
         <h2 id="about-title">Масштаб предыдущего опыта</h2>
         <p class="block-lede">До Verifix — продуктовый дизайн, DesignOps и руководство дизайном в корпоративных системах. Сейчас усиливаю продуктовую роль на живых AI-кейсах</p>
       </div>
@@ -453,11 +455,30 @@
           <p>Руководила работой 5 дизайнеров на 10 проектах. Развивала UX-исследования, профессиональный рост команды и рабочие процессы. Работала с корпоративными BI-, ERP- и BPM-системами.</p>
         </article>
       </div>
+
+      <div class="experience" aria-labelledby="experience-title">
+        <h3 id="experience-title" class="experience-title">Компании</h3>
+        <p class="experience-lede">Работала в этих компаниях и с ними над продуктами и цифровыми сервисами</p>
+        <ul class="logo-row">
+          <li>
+            <img src="media/logos/severstal-infocom.svg" alt="Северсталь Инфоком" width="280" height="64" loading="lazy" decoding="async">
+          </li>
+          <li>
+            <img src="media/logos/greenatom.svg" alt="Гринатом" width="220" height="64" loading="lazy" decoding="async">
+          </li>
+          <li>
+            <img src="media/logos/reycartz.svg" alt="Рейкартц Отели" width="260" height="64" loading="lazy" decoding="async">
+          </li>
+          <li>
+            <img src="media/logos/azimut.svg" alt="Азимут Отели" width="240" height="64" loading="lazy" decoding="async">
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="contact-inner">
-        <p class="index index-light">06</p>
+        <p class="index index-light">04</p>
         <h2 id="contact-title">Обсудим ваш продукт?</h2>
         <p class="contact-lede">Ищу PM-роль в AI- или B2B-команде. Буду рада обсудить задачи, где полезны мой опыт исследований, продуктового дизайна и разработки с AI-инструментами</p>
         <p class="contact-extra">Также открыта к проектной работе над автоматизацией рабочих процессов</p>
@@ -467,6 +488,6 @@
     </section>
   </main>
 
-  <script src="main.js?v=24"></script>
+  <script src="main.js?v=25"></script>
 </body>
 </html>
