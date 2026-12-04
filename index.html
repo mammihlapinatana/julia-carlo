@@ -5,48 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Юлия Карло — Product Manager · AI / B2B</title>
   <meta name="description" content="Юлия Карло — Product Manager. AI-продукты для сложных B2B-процессов: Verifix (мониторинг договоров), Matrix (рабочая таблица документов). LegalTech · CorpTech.">
-  <meta name="theme-color" content="#11140f">
+  <meta name="theme-color" content="#141414">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=30">
+  <link rel="stylesheet" href="styles.css?v=31">
 </head>
 <body>
   <a class="skip" href="#hero">К содержанию</a>
 
+  <!-- Muzli hiring guide: role + contact always visible without scrolling -->
   <header class="topbar">
-    <a class="topbar-brand" href="#hero">Юлия Карло</a>
+    <a class="topbar-brand" href="#hero"><em>Ю.</em> Карло</a>
+    <p class="topbar-role">Product Manager · AI / B2B</p>
     <nav class="spine" aria-label="Разделы страницы">
-      <a href="#hero" data-index="0">Профиль</a>
-      <a href="#cases" data-index="1">Кейсы</a>
-      <a href="#about" data-index="2">Опыт</a>
-      <a href="#contact" data-index="3" class="spine-cta">Связаться</a>
+      <a href="#hero">Профиль</a>
+      <a href="#approach">Подход</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#about">Опыт</a>
+      <a href="#contact" class="spine-cta">Связаться</a>
     </nav>
+    <div class="topbar-contact" aria-label="Контакты">
+      <a href="mailto:carlo.jul.a@gmail.com">Почта</a>
+      <a href="https://t.me/nuclear_ka" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
   </header>
 
   <main>
-    <section id="hero" class="hero" aria-labelledby="hero-name">
-      <div class="hero-atmosphere" aria-hidden="true"></div>
+    <!-- VALENTI: oversized name scrolls across charcoal canvas -->
+    <section class="valenti-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Юлия Карло — Product Manager — AI / B2B — LegalTech — CorpTech — </span>
+        <span>Юлия Карло — Product Manager — AI / B2B — LegalTech — CorpTech — </span>
+      </div>
+    </section>
 
+    <!-- Luke Baffait: capsule portrait + Instrument Serif + soft glow -->
+    <!-- Strux Hero + Muzli hiring: who / seniority / relevance in 3 seconds -->
+    <section id="hero" class="hero" aria-labelledby="hero-name">
       <div class="hero-copy">
-        <p class="hero-kicker reveal" style="--d:0">Product Manager · AI / B2B</p>
-        <h1 class="brand-hero reveal" id="hero-name" style="--d:1">
-          <span class="brand-hero-first">Юлия</span>
-          <em class="brand-hero-last">Карло</em>
+        <p class="hero-kicker reveal line-reveal" style="--d:0">Hero · кто я</p>
+        <h1 class="brand-hero" id="hero-name">
+          <span class="line-reveal reveal" style="--d:1">Юлия</span>
+          <em class="line-reveal reveal" style="--d:2">Карло</em>
         </h1>
-        <p class="claim reveal" id="hero-claim" style="--d:2">Создаю AI-продукты для сложных рабочих процессов</p>
-        <p class="lede reveal" style="--d:3">Соединяю UX-исследования, продуктовую проработку и разработку с AI-инструментами. В Verifix работаю напрямую с заказчиком и создаю систему мониторинга договоров вместе с дизайнером и специалистом по&nbsp;1С</p>
-        <p class="actions reveal" style="--d:4">
-          <a class="action" href="#cases">Смотреть кейсы <span aria-hidden="true">→</span></a>
-          <a class="action action-quiet" href="#contact">Написать</a>
+        <p class="claim line-reveal reveal" id="hero-claim" style="--d:3">Создаю AI-продукты для сложных рабочих процессов</p>
+        <p class="lede reveal" style="--d:4">Соединяю UX-исследования, продуктовую проработку и разработку с AI-инструментами. В Verifix работаю напрямую с заказчиком и создаю систему мониторинга договоров вместе с дизайнером и специалистом по&nbsp;1С</p>
+        <p class="actions reveal" style="--d:5">
+          <a class="action" href="#cases"><span class="action-label">Смотреть кейсы</span> <span aria-hidden="true">→</span></a>
+          <a class="action action-quiet" href="https://www.linkedin.com/in/julia-carlo" target="_blank" rel="noopener noreferrer"><span class="action-label">LinkedIn / профиль</span></a>
         </p>
-        <p class="hero-tags reveal" style="--d:5">AI · B2B · LegalTech · CorpTech</p>
+        <p class="hero-tags reveal" style="--d:6">AI · B2B · LegalTech · CorpTech · открыта к PM-ролям и проектам</p>
       </div>
 
       <aside class="hero-stage reveal-stage" aria-label="Портрет">
+        <div class="capsule-glow" aria-hidden="true"></div>
         <figure class="portrait-plate">
-          <div class="portrait-frame">
+          <div class="portrait-frame capsule">
             <img
               src="media/julia.jpg"
               alt="Портрет Юлии Карло"
@@ -56,60 +72,86 @@
               fetchpriority="high">
           </div>
           <figcaption>
-            <p class="plate-role">Полная разработка продукта</p>
-            <p class="plate-note">Открыта к ролям PM в AI и B2B · также к проектной работе</p>
+            <p class="plate-role"><em>Полная разработка продукта</em></p>
           </figcaption>
         </figure>
       </aside>
     </section>
 
-    <section id="cases" class="block cases" aria-labelledby="cases-title">
-      <div class="block-head">
-        <p class="index">01 · Selected work</p>
-        <h2 id="cases-title">Кейсы, которые показывают продуктовую роль</h2>
-        <p class="block-lede">Два масштаба: продукт с нуля и развитие фичи внутри живой системы. Описание открывается по клику на карточку</p>
+    <!-- Strux: About — frames approach and strategic value -->
+    <section id="approach" class="block approach" aria-labelledby="approach-title">
+      <div class="spread">
+        <div class="block-head">
+          <p class="index">01 · Approach</p>
+          <h2 id="approach-title" class="line-stack">
+            <span class="line-reveal reveal-item">Как я веду</span>
+            <span class="line-reveal reveal-item">продуктовую работу</span>
+          </h2>
+        </div>
+        <ol class="approach-grid" data-reveal-group>
+          <li class="reveal-item">
+            <span class="approach-num">01</span>
+            <h3>Сначала — проблема и ограничения</h3>
+            <p>Выясняю, что мешает работе сейчас, и сужаю первый объём так, чтобы он решал реальный сценарий, а не всё сразу</p>
+          </li>
+          <li class="reveal-item">
+            <span class="approach-num">02</span>
+            <h3>Решения вместо «процесса ради процесса»</h3>
+            <p>Фиксирую trade-off: какие данные показывать, что автоматизировать, где нужна проверка человеком</p>
+          </li>
+          <li class="reveal-item">
+            <span class="approach-num">03</span>
+            <h3>Довожу до использования</h3>
+            <p>Работаю с заказчиком, дизайном и 1С, развиваю продукт по обратной связи и готовлю измерения эффекта</p>
+          </li>
+        </ol>
       </div>
+    </section>
 
-      <div class="case-index" data-reveal-group>
-        <button
-          type="button"
-          class="case-tile reveal-item"
-          data-case-open="verifix"
-          aria-expanded="false"
-          aria-controls="verifix">
-          <div class="case-tile-top">
-            <p class="case-tile-meta">01 · Verifix · B2B-продукт</p>
-            <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
-          </div>
-          <p class="case-tile-title">Мониторинг исполнения договоров</p>
-          <p class="case-tile-impact">Собрала разрозненные источники (1С, ЕИС, документы) в одно рабочее пространство для контроля рисков на всех этапах контракта</p>
-          <p class="case-tile-summary">Мониторинг рисков по исполняемым контрактам на всех жизненных этапах контракта: заключение, исполнение и завершение</p>
-        </button>
+    <!-- Tabfolio case cards + Strux Case Studies + Muzli impact lines -->
+    <section id="cases" class="block cases" aria-labelledby="cases-title">
+      <div class="spread">
+        <div class="block-head">
+          <p class="index">02 · Case studies</p>
+          <h2 id="cases-title">Доказательства продуктовой роли</h2>
+          <p class="block-lede">Карточки с клиентом и годом. Внутри — problem → process → result. Открываются по клику</p>
+        </div>
 
-        <button
-          type="button"
-          class="case-tile reveal-item"
-          data-case-open="matrix"
-          aria-expanded="false"
-          aria-controls="matrix">
-          <div class="case-tile-top">
-            <p class="case-tile-meta">02 · Matrix · Фича внутри Verifix</p>
-            <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
-          </div>
-          <p class="case-tile-title">От списка файлов — к рабочей таблице</p>
-          <p class="case-tile-impact">Перестроила сценарий работы с документами: вместо длинного списка — сводка по типам с нужными полями для сопоставления</p>
-          <p class="case-tile-summary">Массовая обработка документов, сопровождающий контракт, и извлечение из них необходимой информации в удобную сводку</p>
-        </button>
+        <div class="case-index" data-reveal-group>
+          <button type="button" class="case-tile reveal-item" data-case-open="verifix" aria-expanded="false" aria-controls="verifix">
+            <div class="case-tile-top">
+              <p class="case-tile-meta"><span>Клиент · СРО / B2B</span><span>2024–2026</span></p>
+              <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+            </div>
+            <p class="case-tile-product">Verifix</p>
+            <p class="case-tile-title">Мониторинг исполнения договоров</p>
+            <p class="case-tile-impact">Собрала 1С, ЕИС и документы в одно рабочее пространство для контроля рисков на всех этапах контракта</p>
+            <p class="case-tile-summary">Мониторинг рисков по исполняемым контрактам на всех жизненных этапах контракта: заключение, исполнение и завершение</p>
+            <p class="case-tile-flow">Problem → Process → Result</p>
+          </button>
+
+          <button type="button" class="case-tile reveal-item" data-case-open="matrix" aria-expanded="false" aria-controls="matrix">
+            <div class="case-tile-top">
+              <p class="case-tile-meta"><span>Продукт · внутри Verifix</span><span>2025–2026</span></p>
+              <span class="case-tile-go"><span data-case-go-label>Открыть кейс</span> <span aria-hidden="true">→</span></span>
+            </div>
+            <p class="case-tile-product">Matrix</p>
+            <p class="case-tile-title">От списка файлов — к рабочей таблице</p>
+            <p class="case-tile-impact">Перестроила сценарий: вместо длинного списка файлов — сводка по типам с полями для сопоставления</p>
+            <p class="case-tile-summary">Массовая обработка документов, сопровождающий контракт, и извлечение из них необходимой информации в удобную сводку</p>
+            <p class="case-tile-flow">Problem → Process → Result</p>
+          </button>
+        </div>
       </div>
     </section>
 
     <section id="verifix" class="block case" aria-labelledby="verifix-title" hidden data-case-panel>
-      <div class="case-rail">
+      <div class="spread case-rail">
         <p class="index">Case 01 · Verifix</p>
         <h2 id="verifix-title">Мониторинг исполнения договоров</h2>
-        <div class="case-frame">
+        <div class="case-frame strux-flow">
           <div class="case-col">
-            <h3 class="case-label">Задача</h3>
+            <h3 class="case-label">Problem</h3>
             <div class="prose">
               <p>Чтобы проверить исполнение договора, сотруднику строительной СРО (саморегулируемой организации) нужно сопоставить сведения из&nbsp;1С, ЕИС (Единой информационной системы в сфере закупок) и документов. Важно понять, где есть риск, а где для вывода пока не хватает данных.</p>
               <p>Verifix собирает эти сведения в одном рабочем пространстве. Реестр помогает выбрать договор для проверки. В карточке можно изучить основание сигнала, этапы, приёмки, оплаты и подтверждающие документы.</p>
@@ -117,17 +159,17 @@
           </div>
           <aside class="case-aside">
             <div>
-              <h3 class="case-label">Моя роль</h3>
+              <h3 class="case-label">Role</h3>
               <p>Разрабатываю продукт с нуля с помощью AI-инструментов и напрямую работаю с заказчиком. Сотрудничаю с дизайнером и специалистом по&nbsp;1С. Развиваю систему по мере её использования.</p>
             </div>
             <div>
-              <h3 class="case-label">Статус</h3>
+              <h3 class="case-label">Result</h3>
               <p>Заказ на разработку оплачен. Системой пользуются несколько сотрудников заказчика. Следующий этап — измерить время работы с договором и объём ручной проверки.</p>
             </div>
           </aside>
         </div>
+        <p class="case-label process-kicker">Process</p>
       </div>
-
       <div class="scope-block" data-reveal-group>
         <h3 class="scope-title reveal-item">Как выбрали первый объём</h3>
         <p class="scope-lede reveal-item">Исходный запрос охватывал несколько процессов: проверку компаний, работу с документами и контроль исполнения договоров. Для первого этапа выбрали мониторинг договоров: этапы, сроки и базовую проверку документов. Интеграции с&nbsp;1С и Госзакупками включили в первый этап — данные должны поступать из существующих источников.</p>
@@ -296,40 +338,37 @@
           </article>
         </div>
       </div>
+    
     </section>
 
     <section id="matrix" class="block case" aria-labelledby="matrix-title" hidden data-case-panel>
-      <div class="case-rail">
-        <p class="index">Case 02 · Matrix · Фича внутри Verifix</p>
+      <div class="spread case-rail">
+        <p class="index">Case 02 · Matrix · внутри Verifix</p>
         <h2 id="matrix-title">От списка файлов — к рабочей таблице по договору</h2>
-        <div class="case-frame">
+        <div class="case-frame strux-flow">
           <div class="case-col">
-            <h3 class="case-label">Задача</h3>
+            <h3 class="case-label">Problem</h3>
             <div class="prose">
               <p>В карточке договора накапливаются акты, платёжные документы, дополнительные соглашения и другие файлы. Сотруднику нужно найти конкретные сведения и сопоставить документы. Длинный список файлов не помогает быстро увидеть нужные данные.</p>
             </div>
-            <h3 class="case-label">Подход</h3>
+            <h3 class="case-label">Approach</h3>
             <div class="prose">
               <p>Предложила организовать документы по типам. Акты, платежи и претензии отвечают на разные вопросы, поэтому для них нужны разные наборы полей. Общие сведения — источник, номер, дата, сумма и статус разбора — связывают документы в единую рабочую таблицу.</p>
             </div>
           </div>
           <aside class="case-aside">
             <div>
-              <h3 class="case-label">Моя роль</h3>
+              <h3 class="case-label">Role</h3>
               <p>Уточнила пользовательский сценарий и пересмотрела структуру представления документов. Предложила группировать их по типам вместо этапов договора: в большинстве рассматриваемых договоров нескольких этапов нет. Уточнила нужные сведения — источник документа и состав работ — и предложила рассматривать претензии отдельно. Поддержала чат на уровне конкретного документа как направление развития.</p>
             </div>
             <div>
-              <h3 class="case-label">Статус</h3>
-              <p>Текущая версия развёрнута в production. Фича развивается.</p>
-            </div>
-            <div>
-              <h3 class="case-label">Ожидаемая польза</h3>
-              <p>Меньше ручного поиска по файлам и более удобное сопоставление сведений по договору.</p>
+              <h3 class="case-label">Result</h3>
+              <p>Текущая версия развёрнута в production. Фича развивается. Ожидаемая польза: меньше ручного поиска по файлам и более удобное сопоставление сведений по договору.</p>
             </div>
           </aside>
         </div>
+        <p class="case-label process-kicker">Process</p>
       </div>
-
       <div class="carousel" data-carousel>
         <div class="carousel-toolbar">
           <p class="carousel-caption">Концепция сценария. Данные демонстрационные.</p>
@@ -434,51 +473,74 @@
           </article>
         </div>
       </div>
+    
     </section>
 
-    <section id="about" class="block about" aria-labelledby="about-title">
-      <div class="block-head">
-        <p class="index">02 · Background</p>
-        <h2 id="about-title">Опыт до продуктовой роли</h2>
-        <p class="block-lede">До Verifix — продуктовый дизайн, DesignOps и руководство дизайном в корпоративных системах. Сейчас усиливаю продуктовую роль на живых AI-кейсах</p>
-      </div>
-
-      <div class="posts">
-        <article class="post">
-          <p class="post-meta">GenAI · Enterprise</p>
-          <h3>ДаВинчи — корпоративная GenAI-платформа</h3>
-          <p>Работала над платформой примерно с 10&nbsp;000 пользователей: позиционированием, исследованиями, пользовательскими сценариями и интерфейсами. Организовывала взаимодействие дизайна, аналитики и фронтенда.</p>
-        </article>
-        <article class="post">
-          <p class="post-meta">DesignOps · Leadership</p>
-          <h3>DesignOps и руководство дизайном</h3>
-          <p>Руководила работой 5 дизайнеров на 10 проектах. Развивала UX-исследования, профессиональный рост команды и рабочие процессы. Работала с корпоративными BI-, ERP- и BPM-системами.</p>
-        </article>
-      </div>
-
-      <div class="experience" aria-labelledby="experience-title">
-        <h3 id="experience-title" class="experience-title">Компании</h3>
-        <p class="experience-lede">Работала в этих компаниях и с ними над продуктами и цифровыми сервисами</p>
-        <ul class="logo-row">
-          <li>
-            <img src="media/logos/severstal-infocom.svg" alt="Северсталь Инфоком" width="280" height="64" loading="lazy" decoding="async">
+    <!-- Strux Results: quantified / concrete outcomes from real status -->
+    <section id="results" class="block results" aria-labelledby="results-title">
+      <div class="spread">
+        <div class="block-head">
+          <p class="index">03 · Results</p>
+          <h2 id="results-title">Что уже произошло</h2>
+        </div>
+        <ul class="results-grid" data-reveal-group>
+          <li class="reveal-item">
+            <p class="results-kicker">Verifix</p>
+            <p class="results-value">В работе у заказчика</p>
+            <p class="results-note">Оплаченная разработка · несколько сотрудников уже пользуются системой</p>
           </li>
-          <li>
-            <img src="media/logos/greenatom.svg" alt="Гринатом" width="220" height="64" loading="lazy" decoding="async">
+          <li class="reveal-item">
+            <p class="results-kicker">Matrix</p>
+            <p class="results-value">В production</p>
+            <p class="results-note">Фича развёрнута и развивается по сценарию работы с документами</p>
           </li>
-          <li>
-            <img src="media/logos/reycartz.svg" alt="Рейкартц Отели" width="260" height="64" loading="lazy" decoding="async">
-          </li>
-          <li>
-            <img src="media/logos/azimut.svg" alt="Азимут Отели" width="240" height="64" loading="lazy" decoding="async">
+          <li class="reveal-item">
+            <p class="results-kicker">Фокус дальше</p>
+            <p class="results-value">Измерить эффект</p>
+            <p class="results-note">Время работы с договором и объём ручной проверки — следующий этап</p>
           </li>
         </ul>
       </div>
     </section>
 
+    <section id="about" class="block about" aria-labelledby="about-title">
+      <div class="spread">
+        <div class="block-head">
+          <p class="index">04 · Background</p>
+          <h2 id="about-title">Опыт до продуктовой роли</h2>
+          <p class="block-lede">До Verifix — продуктовый дизайн, DesignOps и руководство дизайном в корпоративных системах. Сейчас усиливаю продуктовую роль на живых AI-кейсах</p>
+        </div>
+
+        <div class="posts">
+          <article class="post">
+            <p class="post-meta">GenAI · Enterprise</p>
+            <h3>ДаВинчи — корпоративная GenAI-платформа</h3>
+            <p>Работала над платформой примерно с 10&nbsp;000 пользователей: позиционированием, исследованиями, пользовательскими сценариями и интерфейсами. Организовывала взаимодействие дизайна, аналитики и фронтенда.</p>
+          </article>
+          <article class="post">
+            <p class="post-meta">DesignOps · Leadership</p>
+            <h3>DesignOps и руководство дизайном</h3>
+            <p>Руководила работой 5 дизайнеров на 10 проектах. Развивала UX-исследования, профессиональный рост команды и рабочие процессы. Работала с корпоративными BI-, ERP- и BPM-системами.</p>
+          </article>
+        </div>
+
+        <div class="experience" aria-labelledby="experience-title">
+          <h3 id="experience-title" class="experience-title">Компании</h3>
+          <p class="experience-lede">Работала в этих компаниях и с ними над продуктами и цифровыми сервисами</p>
+          <ul class="logo-row">
+            <li><img src="media/logos/severstal-infocom.svg" alt="Северсталь Инфоком" width="280" height="64" loading="lazy" decoding="async"></li>
+            <li><img src="media/logos/greenatom.svg" alt="Гринатом" width="220" height="64" loading="lazy" decoding="async"></li>
+            <li><img src="media/logos/reycartz.svg" alt="Рейкартц Отели" width="260" height="64" loading="lazy" decoding="async"></li>
+            <li><img src="media/logos/azimut.svg" alt="Азимут Отели" width="240" height="64" loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strux CTA -->
     <section id="contact" class="contact" aria-labelledby="contact-title">
       <div class="contact-inner">
-        <p class="index index-light">03 · Contact</p>
+        <p class="index index-light">05 · CTA</p>
         <h2 id="contact-title">Обсудим ваш продукт?</h2>
         <p class="contact-lede">Ищу PM-роль в AI- или B2B-команде. Буду рада обсудить задачи, где полезны мой опыт исследований, продуктового дизайна и разработки с AI-инструментами</p>
         <p class="contact-extra">Также открыта к проектной работе над автоматизацией рабочих процессов</p>
@@ -488,6 +550,6 @@
     </section>
   </main>
 
-  <script src="main.js?v=30"></script>
+  <script src="main.js?v=31"></script>
 </body>
 </html>

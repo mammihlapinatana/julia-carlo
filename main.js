@@ -41,6 +41,7 @@ function currentSectionId() {
     if (top <= probe) current = section.id;
   }
   if (current === "verifix" || current === "matrix") return "cases";
+  if (current === "results") return "cases";
   return current;
 }
 
